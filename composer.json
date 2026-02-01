@@ -1,0 +1,19 @@
+{
+    "name": "siam/elementor-widgets-pack",
+    "description": "wordpress wedgets",
+    "type": "wp-plugin",
+    "license": "GPL-2.0-Only",
+    "autoload": {
+        "psr-4": {
+            "Siam\\ElementorWidgetsPack\\": "includes/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sharafat siam",
+            "email": "siamsharafat531@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
